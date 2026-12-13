@@ -1,5 +1,6 @@
 package com.dapurnusantara.ui.main
 
+import android.content.Intent
 import android.os.Bundle
 import android.view.View
 import android.view.inputmethod.EditorInfo
@@ -10,6 +11,7 @@ import androidx.fragment.app.activityViewModels
 import com.dapurnusantara.DapurApplication
 import com.dapurnusantara.R
 import com.dapurnusantara.databinding.FragmentSearchBinding
+import com.dapurnusantara.ui.favorites.FavoritesActivity
 
 class SearchFragment : Fragment(R.layout.fragment_search) {
 
@@ -46,6 +48,9 @@ class SearchFragment : Fragment(R.layout.fragment_search) {
         }
 
         binding.randomButton.setOnClickListener { viewModel.onRandom() }
+        binding.favoritesButton.setOnClickListener {
+            startActivity(Intent(requireContext(), FavoritesActivity::class.java))
+        }
     }
 
     override fun onDestroyView() {
