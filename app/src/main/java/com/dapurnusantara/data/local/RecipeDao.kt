@@ -52,6 +52,22 @@ interface RecipeDao {
     fun observeFavorites(): Flow<List<RecipeCard>>
 
     @Query("SELECT * FROM recipes WHERE id = :id")
+    fun observeRecipe(id: String): Flow<RecipeEntity?>
+
+    @Query(
+        """
+        SELECT i.nama, ri.measure FROM recipe_ingredients ri
+        JOIN ingredients i ON i.id = ri.ingredient_id
+        WHERE ri.recipe_id = :recipeId
+        ORDER BY i.nama
+        """
+    )
+    fun observeIngredientLines(recipeId: String): Flow<List<IngredientLine>>
+
+    @Query("SELECT EXISTS(SELECT 1 FROM favorites WHERE recipe_id = :recipeId)")
+    fun observeIsFavorite(recipeId: String): Flow<Boolean>
+
+    @Query("SELECT * FROM recipes WHERE id = :id")
     suspend fun getRecipe(id: String): RecipeEntity?
 
     @Query(
