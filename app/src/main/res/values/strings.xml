@@ -1,3 +1,25 @@
 <resources>
     <string name="app_name">DapurNusantara</string>
+    <string name="search_hint">Cari resep atau bahan</string>
+    <string name="category_all">Semua</string>
+    <string name="category_ayam">Ayam</string>
+    <string name="category_sapi">Sapi</string>
+    <string name="category_seafood">Seafood</string>
+    <string name="category_sayur">Sayur</string>
+    <string name="category_dessert">Dessert</string>
+    <string name="random_recipe">Acak</string>
+    <string name="empty_recipes">Belum ada resep. Tekan Acak atau cari dari internet.</string>
+    <string name="favorite">Favorit</string>
+    <string name="ingredients">Bahan</string>
+    <string name="steps">Langkah</string>
+    <string name="add_favorite">Tambah ke favorit</string>
+    <string name="remove_favorite">Hapus dari favorit</string>
+    <string name="no_favorites">Belum ada resep favorit.</string>
+    <string name="back">Kembali</string>
+    <string name="title_favorites">Favorit</string>
+    <string name="title_detail">Detail Resep</string>
+    <string name="network_error">Gagal memuat dari internet, menampilkan data tersimpan</string>
+    <string name="random_error">Resep acak gagal dimuat</string>
+    <string name="local_error">Gagal membaca data lokal</string>
+    <string name="image_description">Foto resep</string>
 </resources>
