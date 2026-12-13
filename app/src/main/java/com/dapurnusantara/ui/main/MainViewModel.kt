@@ -7,6 +7,7 @@ import androidx.lifecycle.createSavedStateHandle
 import androidx.lifecycle.viewModelScope
 import androidx.lifecycle.viewmodel.initializer
 import androidx.lifecycle.viewmodel.viewModelFactory
+import com.dapurnusantara.R
 import com.dapurnusantara.data.RecipeRepository
 import com.dapurnusantara.data.local.model.RecipeCard
 import com.dapurnusantara.ui.UiState
@@ -34,8 +35,8 @@ class MainViewModel(
     val query: StateFlow<String> = savedStateHandle.getStateFlow(KEY_QUERY, "")
     val kategori: StateFlow<String> = savedStateHandle.getStateFlow(KEY_KATEGORI, "Semua")
 
-    private val _messages = MutableSharedFlow<String>(extraBufferCapacity = 1)
-    val messages: SharedFlow<String> = _messages.asSharedFlow()
+    private val _messages = MutableSharedFlow<Int>(extraBufferCapacity = 1)
+    val messages: SharedFlow<Int> = _messages.asSharedFlow()
 
     private val _openRecipe = MutableSharedFlow<String>(extraBufferCapacity = 1)
     val openRecipe: SharedFlow<String> = _openRecipe.asSharedFlow()
@@ -60,7 +61,7 @@ class MainViewModel(
         if (current.isBlank()) return
         viewModelScope.launch {
             repository.refreshSearch(current).onFailure {
-                _messages.emit("Gagal memuat dari internet, menampilkan data tersimpan")
+                _messages.emit(R.string.network_error)
             }
         }
     }
@@ -73,7 +74,7 @@ class MainViewModel(
         viewModelScope.launch {
             repository.getRandomRecipe()
                 .onSuccess { _openRecipe.emit(it) }
-                .onFailure { _messages.emit("Resep acak gagal dimuat") }
+                .onFailure { _messages.emit(R.string.random_error) }
         }
     }
 

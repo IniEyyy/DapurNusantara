@@ -20,6 +20,5 @@
     <string name="title_detail">Detail Resep</string>
     <string name="network_error">Gagal memuat dari internet, menampilkan data tersimpan</string>
     <string name="random_error">Resep acak gagal dimuat</string>
-    <string name="local_error">Gagal membaca data lokal</string>
     <string name="image_description">Foto resep</string>
 </resources>
