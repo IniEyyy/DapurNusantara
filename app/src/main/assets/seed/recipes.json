@@ -30,6 +30,10 @@
       {
         "nama": "jeruk limau",
         "measure": "2 buah"
+      },
+      {
+        "nama": "lontong",
+        "measure": "2 buah"
       }
     ]
   },
@@ -44,6 +48,18 @@
       {
         "nama": "ayam",
         "measure": "1 ekor"
+      },
+      {
+        "nama": "bawang merah",
+        "measure": "6 butir"
+      },
+      {
+        "nama": "bawang putih",
+        "measure": "4 siung"
+      },
+      {
+        "nama": "kemiri",
+        "measure": "4 butir"
       },
       {
         "nama": "kunyit",
@@ -126,6 +142,10 @@
         "measure": "8 butir"
       },
       {
+        "nama": "bawang putih",
+        "measure": "5 siung"
+      },
+      {
         "nama": "kemiri",
         "measure": "4 butir"
       },
@@ -158,6 +178,10 @@
       {
         "nama": "ayam",
         "measure": "300 g"
+      },
+      {
+        "nama": "bawang putih",
+        "measure": "3 siung"
       },
       {
         "nama": "air",
@@ -232,6 +256,14 @@
         "measure": "10 buah"
       },
       {
+        "nama": "bawang merah",
+        "measure": "8 butir"
+      },
+      {
+        "nama": "jahe",
+        "measure": "2 ruas"
+      },
+      {
         "nama": "daun kemangi",
         "measure": "1 ikat"
       },
@@ -250,7 +282,7 @@
     "nama": "Mie Ayam",
     "kategori": "Ayam",
     "area": "Jawa Tengah",
-    "instruksi": "1. Rebus mie telur sampai matang lalu tiriskan.\n2. Tumis bawang putih lalu masukkan ayam cincang.\n3. Tambahkan kecap manis dan sedikit air, masak sampai kering.\n4. Rebus sawi hijau sebentar.\n5. Tata mie, sawi, dan topping ayam dalam mangkuk.",
+    "instruksi": "1. Rebus mie telur sampai matang lalu tiriskan.\n2. Tumis bawang putih lalu masukkan ayam cincang.\n3. Tambahkan kecap manis dan sedikit air, masak sampai kering.\n4. Rebus sawi hijau sebentar.\n5. Tata mie, sawi, dan topping ayam dalam mangkuk, taburi irisan daun bawang.",
     "imageLocal": "seed_images/seed-mie-ayam.webp",
     "ingredients": [
       {
@@ -284,12 +316,20 @@
     "nama": "Rendang Daging",
     "kategori": "Sapi",
     "area": "Sumatera Barat",
-    "instruksi": "1. Haluskan cabai, bawang merah, bawang putih, dan lengkuas.\n2. Tumis bumbu halus bersama serai dan daun kunyit.\n3. Masukkan daging sapi dan aduk sampai berubah warna.\n4. Tuang santan dan masak dengan api kecil.\n5. Masak sampai kuah menyusut dan bumbu menghitam.",
+    "instruksi": "1. Haluskan cabai merah, bawang merah, bawang putih, dan lengkuas.\n2. Tumis bumbu halus bersama serai dan daun kunyit.\n3. Masukkan daging sapi dan aduk sampai berubah warna.\n4. Tuang santan dan masak dengan api kecil.\n5. Masak sampai kuah menyusut dan bumbu menghitam.",
     "imageLocal": "seed_images/seed-rendang-daging.webp",
     "ingredients": [
       {
         "nama": "daging sapi",
         "measure": "1 kg"
+      },
+      {
+        "nama": "bawang merah",
+        "measure": "10 butir"
+      },
+      {
+        "nama": "bawang putih",
+        "measure": "6 siung"
       },
       {
         "nama": "santan",
@@ -328,6 +368,10 @@
       {
         "nama": "kecap manis",
         "measure": "8 sdm"
+      },
+      {
+        "nama": "bawang putih",
+        "measure": "5 siung"
       },
       {
         "nama": "kentang",
@@ -386,7 +430,7 @@
     "nama": "Rawon",
     "kategori": "Sapi",
     "area": "Jawa Timur",
-    "instruksi": "1. Rendam kluwek lalu ambil isinya dan haluskan.\n2. Tumis bumbu halus bersama serai dan daun jeruk.\n3. Masukkan daging sapi dan aduk sampai berubah warna.\n4. Tuang air dan masak sampai daging empuk.\n5. Sajikan rawon dengan tauge dan sambal.",
+    "instruksi": "1. Rendam kluwek lalu ambil isinya dan haluskan.\n2. Tumis irisan bawang merah bersama bumbu halus, serai, dan daun jeruk.\n3. Masukkan daging sapi dan aduk sampai berubah warna.\n4. Tuang air dan masak sampai daging empuk.\n5. Sajikan rawon dengan taoge dan sambal.",
     "imageLocal": "seed_images/seed-rawon.webp",
     "ingredients": [
       {
@@ -398,7 +442,7 @@
         "measure": "5 buah"
       },
       {
-        "nama": "tauge",
+        "nama": "taoge",
         "measure": "100 g"
       },
       {
@@ -428,6 +472,18 @@
         "measure": "500 g"
       },
       {
+        "nama": "bawang putih",
+        "measure": "4 siung"
+      },
+      {
+        "nama": "kemiri",
+        "measure": "3 butir"
+      },
+      {
+        "nama": "jahe",
+        "measure": "2 ruas"
+      },
+      {
         "nama": "santan",
         "measure": "500 ml"
       },
@@ -454,12 +510,24 @@
     "nama": "Empal Gentong",
     "kategori": "Sapi",
     "area": "Cirebon",
-    "instruksi": "1. Rebus daging sapi dengan daun salam sampai empuk.\n2. Potong daging menjadi dadu kecil.\n3. Haluskan kunyit, bawang merah, bawang putih, dan kemiri.\n4. Tumis bumbu halus bersama serai sampai harum.\n5. Masak daging dengan bumbu dan santan sampai kuah mengental.",
+    "instruksi": "1. Rebus daging sapi dengan daun salam sampai empuk.\n2. Potong daging menjadi dadu kecil.\n3. Haluskan kunyit, bawang merah, bawang putih, dan kemiri.\n4. Tumis bumbu halus bersama serai sampai harum.\n5. Masak daging dengan bumbu dan santan sampai kuah mengental, sajikan dengan taburan daun kucai.",
     "imageLocal": "seed_images/seed-empal-gentong.webp",
     "ingredients": [
       {
         "nama": "daging sapi",
         "measure": "1 kg"
+      },
+      {
+        "nama": "daun salam",
+        "measure": "2 lembar"
+      },
+      {
+        "nama": "bawang putih",
+        "measure": "4 siung"
+      },
+      {
+        "nama": "kemiri",
+        "measure": "3 butir"
       },
       {
         "nama": "santan",
@@ -488,7 +556,7 @@
     "nama": "Pepes Ikan",
     "kategori": "Seafood",
     "area": "Jawa Barat",
-    "instruksi": "1. Bersihkan ikan lalu lumuri dengan garam dan kunyit.\n2. Haluskan cabai, bawang merah, dan bawang putih.\n3. Campur ikan dengan bumbu dan daun kemangi.\n4. Bungkus ikan dengan daun pisang bersama irisan tomat.\n5. Kukus selama 30 menit lalu bakar sebentar.",
+    "instruksi": "1. Bersihkan ikan lalu lumuri dengan garam dan kunyit.\n2. Haluskan cabai merah, bawang merah, dan bawang putih.\n3. Campur ikan dengan bumbu dan daun kemangi.\n4. Bungkus ikan dengan daun pisang bersama irisan tomat.\n5. Kukus selama 30 menit lalu bakar sebentar.",
     "imageLocal": "seed_images/seed-pepes-ikan.webp",
     "ingredients": [
       {
@@ -506,6 +574,14 @@
       {
         "nama": "cabai merah",
         "measure": "5 buah"
+      },
+      {
+        "nama": "bawang merah",
+        "measure": "5 butir"
+      },
+      {
+        "nama": "bawang putih",
+        "measure": "3 siung"
       },
       {
         "nama": "daun pisang",
@@ -562,6 +638,14 @@
       {
         "nama": "udang",
         "measure": "500 g"
+      },
+      {
+        "nama": "jeruk nipis",
+        "measure": "1 buah"
+      },
+      {
+        "nama": "bawang putih",
+        "measure": "3 siung"
       },
       {
         "nama": "saus tomat",
@@ -624,12 +708,20 @@
     "nama": "Gulai Ikan",
     "kategori": "Seafood",
     "area": "Sumatera Barat",
-    "instruksi": "1. Bersihkan ikan lalu potong sesuai selera.\n2. Haluskan cabai, bawang merah, kunyit, dan lengkuas.\n3. Tumis bumbu halus bersama serai dan daun jeruk.\n4. Tuang santan dan masak sampai mendidih.\n5. Masukkan ikan dan masak sampai kuah mengental.",
+    "instruksi": "1. Bersihkan ikan lalu potong sesuai selera.\n2. Haluskan cabai merah, bawang merah, kunyit, dan lengkuas.\n3. Tumis bumbu halus bersama serai dan daun jeruk.\n4. Tuang santan dan masak sampai mendidih.\n5. Masukkan ikan dan masak sampai kuah mengental.",
     "imageLocal": "seed_images/seed-gulai-ikan.webp",
     "ingredients": [
       {
         "nama": "ikan tongkol",
         "measure": "600 g"
+      },
+      {
+        "nama": "bawang merah",
+        "measure": "6 butir"
+      },
+      {
+        "nama": "lengkuas",
+        "measure": "2 ruas"
       },
       {
         "nama": "santan",
@@ -658,7 +750,7 @@
     "nama": "Gado-Gado",
     "kategori": "Sayur",
     "area": "Jakarta",
-    "instruksi": "1. Rebus kacang panjang dan taoge sampai matang.\n2. Goreng tahu lalu potong dadu.\n3. Haluskan kacang tanah, cabai, dan bawang putih untuk bumbu.\n4. Campur sayuran dengan bumbu kacang.\n5. Tambahkan telur, tahu, dan kerupuk.",
+    "instruksi": "1. Rebus kacang panjang dan taoge sampai matang.\n2. Goreng tahu lalu potong dadu.\n3. Haluskan kacang tanah, cabai merah, dan bawang putih untuk bumbu.\n4. Campur sayuran dengan bumbu kacang.\n5. Tambahkan telur, tahu, dan kerupuk.",
     "imageLocal": "seed_images/seed-gado-gado.webp",
     "ingredients": [
       {
@@ -668,6 +760,14 @@
       {
         "nama": "tahu",
         "measure": "2 potong"
+      },
+      {
+        "nama": "bawang putih",
+        "measure": "3 siung"
+      },
+      {
+        "nama": "cabai merah",
+        "measure": "3 buah"
       },
       {
         "nama": "kacang tanah",
@@ -692,7 +792,7 @@
     "nama": "Karedok",
     "kategori": "Sayur",
     "area": "Jawa Barat",
-    "instruksi": "1. Cuci semua sayuran lalu potong tipis.\n2. Haluskan kacang tanah, kencur, cabai, dan gula merah.\n3. Campur sayuran mentah dengan bumbu kacang.\n4. Aduk sampai bumbu merata.\n5. Sajikan karedok dengan kerupuk.",
+    "instruksi": "1. Cuci kol, timun, kacang panjang, dan daun kemangi lalu potong tipis.\n2. Haluskan kacang tanah, kencur, cabai merah, dan gula merah.\n3. Campur sayuran mentah dengan bumbu kacang.\n4. Aduk sampai bumbu merata.\n5. Sajikan karedok dengan kerupuk.",
     "imageLocal": "seed_images/seed-karedok.webp",
     "ingredients": [
       {
@@ -718,6 +818,18 @@
       {
         "nama": "kencur",
         "measure": "1 ruas"
+      },
+      {
+        "nama": "cabai merah",
+        "measure": "3 buah"
+      },
+      {
+        "nama": "gula merah",
+        "measure": "50 g"
+      },
+      {
+        "nama": "kerupuk",
+        "measure": "50 g"
       }
     ]
   },
@@ -726,7 +838,7 @@
     "nama": "Sayur Lodeh",
     "kategori": "Sayur",
     "area": "Jawa Tengah",
-    "instruksi": "1. Potong nangka muda dan kacang panjang.\n2. Haluskan bawang merah, bawang putih, dan kemiri.\n3. Tumis bumbu halus dengan daun salam dan lengkuas.\n4. Tuang santan lalu masukkan sayuran.\n5. Masak sampai sayur matang dan kuah meresap.",
+    "instruksi": "1. Potong nangka muda dan kacang panjang.\n2. Haluskan bawang merah, bawang putih, dan kemiri.\n3. Tumis bumbu halus dengan daun salam dan lengkuas.\n4. Tuang santan lalu masukkan sayuran dan irisan cabai hijau.\n5. Masak sampai sayur matang dan kuah meresap.",
     "imageLocal": "seed_images/seed-sayur-lodeh.webp",
     "ingredients": [
       {
@@ -740,6 +852,18 @@
       {
         "nama": "santan",
         "measure": "600 ml"
+      },
+      {
+        "nama": "bawang merah",
+        "measure": "5 butir"
+      },
+      {
+        "nama": "bawang putih",
+        "measure": "3 siung"
+      },
+      {
+        "nama": "kemiri",
+        "measure": "3 butir"
       },
       {
         "nama": "daun salam",
@@ -828,7 +952,7 @@
     "nama": "Perkedel Kentang",
     "kategori": "Sayur",
     "area": "Jawa",
-    "instruksi": "1. Goreng kentang lalu haluskan selagi hangat.\n2. Campur kentang dengan seledri, merica, dan bawang goreng.\n3. Bentuk adonan menjadi bulatan pipih.\n4. Celupkan perkedel ke telur kocok.\n5. Goreng sampai kuning keemasan.",
+    "instruksi": "1. Goreng kentang lalu haluskan selagi hangat.\n2. Campur kentang dengan seledri, merica, dan bawang merah goreng.\n3. Bentuk adonan menjadi bulatan pipih.\n4. Celupkan perkedel ke telur kocok.\n5. Goreng dalam minyak panas sampai kuning keemasan.",
     "imageLocal": "seed_images/seed-perkedel-kentang.webp",
     "ingredients": [
       {
