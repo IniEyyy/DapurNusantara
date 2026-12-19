@@ -1,36 +1,46 @@
 package com.dapurnusantara.data.remote
 
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
 
 class IngredientParserTest {
 
     @Test
-    fun parsesIngredientsAndSkipsBlank() {
-        val meal = mapOf(
-            "strIngredient1" to "Chicken",
-            "strMeasure1" to "1 kg",
-            "strIngredient2" to "   ",
-            "strMeasure2" to "2",
-            "strIngredient3" to "Eggs",
-            "strMeasure3" to "3"
+    fun parsesIngredientLinesAndSkipsBlank() {
+        val result = IngredientParser.parse(
+            listOf(
+                "Chicken, 1 kg",
+                "   ",
+                "Eggs, 3",
+                "Salt and pepper to taste"
+            )
         )
 
-        val result = IngredientParser.parse(meal)
-
-        assertEquals(listOf("chicken", "eggs"), result.map { it.nama })
+        assertEquals(listOf("chicken", "eggs", "salt and pepper to taste"), result.map { it.nama })
         assertEquals("1 kg", result.first().measure)
+        assertNull(result.last().measure)
     }
 
     @Test
     fun searchTextAddsIndonesianTranslation() {
-        val ingredients = IngredientParser.parse(
-            mapOf("strIngredient1" to "Chicken", "strMeasure1" to "1 kg")
-        )
+        val ingredients = IngredientParser.parse(listOf("Chicken thighs, boneless"))
 
         val text = IngredientParser.toSearchText(ingredients)
 
         assertTrue(text.contains("ayam"))
+    }
+
+    @Test
+    fun searchTextMatchesPluralIngredientNames() {
+        val ingredients = IngredientParser.parse(
+            listOf("Cherry tomatoes, halved", "Eggs")
+        )
+
+        val text = IngredientParser.toSearchText(ingredients)
+
+        assertTrue(text.contains("tomat"))
+        assertTrue(text.contains("telur"))
     }
 }

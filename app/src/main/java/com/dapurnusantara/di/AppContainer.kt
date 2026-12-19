@@ -6,7 +6,7 @@ import com.dapurnusantara.data.RecipeRepository
 import com.dapurnusantara.data.SeedLoader
 import com.dapurnusantara.data.local.AppDatabase
 import com.dapurnusantara.data.local.FtsTriggerCallback
-import com.dapurnusantara.data.remote.MealDbService
+import com.dapurnusantara.data.remote.DummyJsonService
 import com.squareup.moshi.Moshi
 import com.squareup.moshi.kotlin.reflect.KotlinJsonAdapterFactory
 import okhttp3.OkHttpClient
@@ -28,18 +28,20 @@ class AppContainer(context: Context) {
         )
         .build()
 
-    private val api: MealDbService = Retrofit.Builder()
-        .baseUrl("https://www.themealdb.com/api/json/v1/1/")
+    private val api: DummyJsonService = Retrofit.Builder()
+        .baseUrl("https://dummyjson.com/")
         .client(okHttp)
         .addConverterFactory(MoshiConverterFactory.create(moshi))
         .build()
-        .create(MealDbService::class.java)
+        .create(DummyJsonService::class.java)
 
     val database: AppDatabase = Room.databaseBuilder(
         context.applicationContext,
         AppDatabase::class.java,
         "dapurnusantara.db"
-    ).addCallback(FtsTriggerCallback()).build()
+    ).addCallback(FtsTriggerCallback())
+        .addMigrations(AppDatabase.MIGRATION_1_2, AppDatabase.MIGRATION_2_3)
+        .build()
 
     val repository = RecipeRepository(
         db = database,

@@ -17,7 +17,7 @@ class DapurApplication : Application() {
         super.onCreate()
         container = AppContainer(this)
         CoroutineScope(SupervisorJob() + Dispatchers.IO).launch {
-            runCatching { container.repository.seedIfEmpty() }
+            runCatching { container.repository.seedMissing() }
                 .onFailure { Log.w("DapurApplication", "Seed import failed", it) }
         }
     }

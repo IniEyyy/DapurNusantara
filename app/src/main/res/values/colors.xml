@@ -1,10 +1,15 @@
 <resources>
-    <color name="primary">#B45309</color>
-    <color name="on_primary">#FFFFFF</color>
-    <color name="primary_container">#FDE68A</color>
-    <color name="on_primary_container">#78350F</color>
-    <color name="secondary">#3F6212</color>
-    <color name="background">#FFFBF5</color>
-    <color name="surface">#FFFFFF</color>
-    <color name="muted">#6B7280</color>
+    <color name="ink">#1F1A17</color>
+    <color name="ink_soft">#4A3F35</color>
+    <color name="muted">#7A6C5E</color>
+    <color name="paper">#FBF3E3</color>
+    <color name="paper_deep">#F1E7D3</color>
+    <color name="surface">#FFFDF7</color>
+    <color name="pandan">#145C43</color>
+    <color name="pandan_deep">#0D4431</color>
+    <color name="pandan_soft">#DDE9D9</color>
+    <color name="kunyit">#F4B53F</color>
+    <color name="kunyit_soft">#FCE8B8</color>
+    <color name="cabai">#D4462A</color>
+    <color name="line">#D9CDB8</color>
 </resources>

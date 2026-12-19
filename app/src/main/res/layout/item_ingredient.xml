@@ -2,22 +2,32 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
+    android:gravity="center_vertical"
     android:orientation="horizontal"
-    android:paddingTop="4dp"
-    android:paddingBottom="4dp">
+    android:paddingTop="9dp"
+    android:paddingBottom="9dp">
+
+    <View
+        android:layout_width="6dp"
+        android:layout_height="6dp"
+        android:background="@drawable/bg_dot_kunyit" />
 
     <TextView
         android:id="@+id/ingredientName"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
         android:layout_weight="1"
-        android:textAppearance="?attr/textAppearanceBodyMedium" />
+        android:textAppearance="@style/TextAppearance.Dapur.BodyMedium"
+        android:textColor="@color/ink"
+        android:textSize="14sp" />
 
     <TextView
         android:id="@+id/ingredientMeasure"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:textAppearance="?attr/textAppearanceBodyMedium"
-        android:textColor="@color/muted" />
+        android:layout_marginStart="10dp"
+        android:textAppearance="@style/TextAppearance.Dapur.Label"
+        android:textSize="12sp" />
 
 </LinearLayout>

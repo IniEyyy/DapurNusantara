@@ -1,22 +1,123 @@
 <resources>
     <string name="app_name">DapurNusantara</string>
+    <string name="home_eyebrow">RESEP RUMAH NUSANTARA</string>
+    <string name="home_title_line1">MASAK APA</string>
+    <string name="home_title_line2">HARI INI?</string>
+    <string name="home_subtitle">Resep rumahan dari seluruh Nusantara. Pilih, masak, dan susun menu mingguanmu.</string>
+    <string name="home_search_cta">Cari resep atau bahan</string>
+    <string name="home_featured_label">PILIHAN HARI INI</string>
+    <string name="home_featured_action">Lihat resep</string>
+    <string name="home_categories">JELAJAHI KATEGORI</string>
+    <string name="home_all_recipes">DARI DAPUR</string>
+    <string name="home_see_all">Lihat semua</string>
+    <string name="home_recipe_count">%1$d resep</string>
+    <string name="random_recipe">Acak</string>
+    <string name="add_recipe">Tambah resep</string>
+    <string name="add_recipe_title">Tambah Resep</string>
+    <string name="add_recipe_subtitle">Resep buatan sendiri, tersimpan di perangkat.</string>
+    <string name="add_recipe_name_label">NAMA RESEP</string>
+    <string name="add_recipe_name_hint">Contoh: Nasi Goreng Kampung</string>
+    <string name="add_recipe_category_label">KATEGORI</string>
+    <string name="add_recipe_photo_label">FOTO (OPSIONAL)</string>
+    <string name="add_recipe_photo_hint">Belum ada foto</string>
+    <string name="add_recipe_pick_photo">Pilih foto</string>
+    <string name="add_recipe_change_photo">Ganti foto</string>
+    <string name="add_recipe_remove_photo">Hapus foto</string>
+    <string name="add_recipe_ingredients_label">BAHAN</string>
+    <string name="add_recipe_ingredients_hint">Satu bahan per baris. Pisahkan nama dan jumlah dengan koma.</string>
+    <string name="add_recipe_ingredients_placeholder">Bawang merah, 3 siung</string>
+    <string name="add_recipe_steps_label">LANGKAH</string>
+    <string name="add_recipe_steps_hint">Tulis satu langkah per baris.</string>
+    <string name="add_recipe_steps_placeholder">Panaskan minyak, lalu tumis bumbu sampai harum.</string>
+    <string name="add_recipe_save">Simpan resep</string>
+    <string name="add_recipe_saving">Menyimpan...</string>
+    <string name="add_recipe_error_name">Nama resep wajib diisi</string>
+    <string name="add_recipe_error_ingredients">Isi minimal satu bahan</string>
+    <string name="add_recipe_error_steps">Isi minimal satu langkah</string>
+    <string name="add_recipe_save_error">Gagal menyimpan resep</string>
+    <string name="nav_home">Jelajah</string>
+    <string name="nav_search">Cari</string>
+    <string name="nav_plan">Rencana</string>
+    <string name="nav_favorites">Favorit</string>
+    <string name="search_title">Cari Resep</string>
+    <string name="search_subtitle">Cari resep tersimpan atau dari katalog dunia.</string>
     <string name="search_hint">Cari resep atau bahan</string>
+    <string name="search_result_count">%1$d resep ditemukan</string>
+    <string name="empty_recipes">Belum ada resep. Tekan Acak atau muat ulang katalog.</string>
+    <string name="search_empty_title">Resep tidak ditemukan</string>
+    <string name="search_empty_hint">Coba kata lain atau tekan Acak untuk ide baru.</string>
     <string name="category_all">Semua</string>
     <string name="category_ayam">Ayam</string>
     <string name="category_sapi">Sapi</string>
     <string name="category_seafood">Seafood</string>
     <string name="category_sayur">Sayur</string>
     <string name="category_dessert">Dessert</string>
-    <string name="random_recipe">Acak</string>
-    <string name="empty_recipes">Belum ada resep. Tekan Acak atau cari dari internet.</string>
-    <string name="favorite">Favorit</string>
-    <string name="ingredients">Bahan</string>
-    <string name="steps">Langkah</string>
-    <string name="add_favorite">Tambah ke favorit</string>
+    <string name="category_others">Lainnya</string>
+    <string name="plan_title">Rencana Masak</string>
+    <string name="plan_subtitle">Susun menu tujuh hari, lalu belanja sekali jalan.</string>
+    <string name="plan_shopping_cta">Buka daftar belanja</string>
+    <string name="plan_shopping_count">Daftar belanja · %1$d bahan</string>
+    <string name="plan_empty_day">Belum ada menu</string>
+    <string name="plan_remove">Hapus dari rencana</string>
+    <string name="plan_added">Ditambahkan ke rencana %1$s</string>
+    <string name="detail_plan_button">Rencanakan</string>
+    <string name="detail_plan_title">Pilih hari untuk resep ini</string>
+    <string name="detail_plan_scheduled">Dijadwalkan: %1$s</string>
+    <string name="action_cancel">Batal</string>
+    <string name="detail_source_seed">Resep Nusantara</string>
+    <string name="detail_source_api">Dari internet</string>
+    <string name="detail_source_manual">Buatan sendiri</string>
+    <string name="detail_ingredients">BAHAN</string>
+    <string name="detail_steps">CARA MEMASAK</string>
+    <string name="detail_ingredient_count">%1$d bahan</string>
+    <string name="detail_meta_time">WAKTU</string>
+    <string name="detail_meta_servings">PORSI</string>
+    <string name="detail_meta_level">TINGKAT</string>
+    <string name="detail_meta_rating">RATING</string>
+    <string name="detail_minutes">%1$d mnt</string>
+    <string name="detail_hours">%1$d jam</string>
+    <string name="detail_servings">%1$d porsi</string>
+    <string name="detail_difficulty_easy">Mudah</string>
+    <string name="detail_difficulty_medium">Sedang</string>
+    <string name="detail_difficulty_hard">Sulit</string>
+    <string name="detail_photo_credit">Foto: %1$s</string>
+    <string name="detail_not_found">Resep tidak ditemukan</string>
+    <string name="add_favorite">Simpan ke favorit</string>
     <string name="remove_favorite">Hapus dari favorit</string>
-    <string name="no_favorites">Belum ada resep favorit.</string>
-    <string name="title_favorites">Favorit</string>
-    <string name="network_error">Gagal memuat dari internet, menampilkan data tersimpan</string>
+    <string name="favorites_title">Favorit</string>
+    <string name="favorites_subtitle">%1$d resep tersimpan</string>
+    <string name="no_favorites_title">Belum ada favorit</string>
+    <string name="no_favorites_hint">Tekan ikon hati di resep untuk menyimpannya di sini.</string>
+    <string name="shopping_title">Daftar Belanja</string>
+    <string name="shopping_subtitle">%1$d bahan dari %2$d resep</string>
+    <string name="shopping_copy">Salin daftar</string>
+    <string name="shopping_copied">Daftar belanja disalin</string>
+    <string name="shopping_reset">Reset centang</string>
+    <string name="shopping_empty_title">Daftar belanja masih kosong</string>
+    <string name="shopping_empty_hint">Tambahkan resep ke Rencana Masak dulu.</string>
+    <string name="shopping_from_plan">Atur rencana</string>
+    <string name="shopping_recipe_label">Untuk %1$s</string>
+    <string name="network_error">Gagal memuat katalog internet, menampilkan data tersimpan</string>
     <string name="random_error">Resep acak gagal dimuat</string>
     <string name="image_description">Foto resep</string>
+    <string name="clear_search">Hapus pencarian</string>
+    <string name="back_description">Kembali</string>
+    <string-array name="day_names">
+        <item>Senin</item>
+        <item>Selasa</item>
+        <item>Rabu</item>
+        <item>Kamis</item>
+        <item>Jumat</item>
+        <item>Sabtu</item>
+        <item>Minggu</item>
+    </string-array>
+    <string-array name="day_short">
+        <item>SEN</item>
+        <item>SEL</item>
+        <item>RAB</item>
+        <item>KAM</item>
+        <item>JUM</item>
+        <item>SAB</item>
+        <item>MIN</item>
+    </string-array>
 </resources>

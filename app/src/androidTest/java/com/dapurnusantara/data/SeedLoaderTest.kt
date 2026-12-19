@@ -32,6 +32,7 @@ class SeedLoaderTest {
             assertTrue(it.nama.isNotBlank())
             assertTrue(it.instruksi.isNotBlank())
             assertTrue(it.ingredients.size >= 3)
+            assertTrue(it.photoCredit.orEmpty().isNotBlank())
         }
     }
 

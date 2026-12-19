@@ -20,7 +20,8 @@
         </activity>
 
         <activity android:name=".ui.detail.DetailActivity" />
-        <activity android:name=".ui.favorites.FavoritesActivity" />
+        <activity android:name=".ui.add.AddRecipeActivity" />
+        <activity android:name=".ui.shopping.ShoppingListActivity" />
     </application>
 
 </manifest>

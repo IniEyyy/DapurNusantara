@@ -16,6 +16,7 @@ data class SeedRecipe(
     val area: String,
     val instruksi: String,
     val imageLocal: String?,
+    val photoCredit: String? = null,
     val ingredients: List<SeedIngredient>
 )
 

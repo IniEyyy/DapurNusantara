@@ -7,10 +7,13 @@ import androidx.room.Query
 import androidx.room.Upsert
 import com.dapurnusantara.data.local.entity.FavoriteEntity
 import com.dapurnusantara.data.local.entity.IngredientEntity
+import com.dapurnusantara.data.local.entity.PlanEntryEntity
 import com.dapurnusantara.data.local.entity.RecipeEntity
 import com.dapurnusantara.data.local.entity.RecipeIngredientEntity
 import com.dapurnusantara.data.local.model.IngredientLine
+import com.dapurnusantara.data.local.model.PlannedRecipe
 import com.dapurnusantara.data.local.model.RecipeCard
+import com.dapurnusantara.data.local.model.ShoppingItem
 import kotlinx.coroutines.flow.Flow
 
 @Dao
@@ -18,7 +21,7 @@ interface RecipeDao {
 
     @Query(
         """
-        SELECT r.id, r.nama, r.kategori, r.image_url, r.image_local,
+        SELECT r.id, r.nama, r.kategori, r.image_url, r.image_local, r.source,
                EXISTS(SELECT 1 FROM favorites f WHERE f.recipe_id = r.id) AS is_favorite
         FROM recipes r
         WHERE (:kategori = 'Semua' OR r.kategori = :kategori)
@@ -29,7 +32,7 @@ interface RecipeDao {
 
     @Query(
         """
-        SELECT r.id, r.nama, r.kategori, r.image_url, r.image_local,
+        SELECT r.id, r.nama, r.kategori, r.image_url, r.image_local, r.source,
                EXISTS(SELECT 1 FROM favorites f WHERE f.recipe_id = r.id) AS is_favorite
         FROM recipes r
         JOIN recipes_fts fts ON r.rowid = fts.rowid
@@ -42,7 +45,7 @@ interface RecipeDao {
 
     @Query(
         """
-        SELECT r.id, r.nama, r.kategori, r.image_url, r.image_local,
+        SELECT r.id, r.nama, r.kategori, r.image_url, r.image_local, r.source,
                EXISTS(SELECT 1 FROM favorites f2 WHERE f2.recipe_id = r.id) AS is_favorite
         FROM recipes r
         JOIN favorites f ON f.recipe_id = r.id
@@ -67,6 +70,33 @@ interface RecipeDao {
     @Query("SELECT EXISTS(SELECT 1 FROM favorites WHERE recipe_id = :recipeId)")
     fun observeIsFavorite(recipeId: String): Flow<Boolean>
 
+    @Query(
+        """
+        SELECT p.day AS day, r.id, r.nama, r.kategori, r.image_url, r.image_local
+        FROM plan_entries p
+        JOIN recipes r ON r.id = p.recipeId
+        ORDER BY p.day, r.nama
+        """
+    )
+    fun observePlan(): Flow<List<PlannedRecipe>>
+
+    @Query("SELECT day FROM plan_entries WHERE recipeId = :recipeId ORDER BY day")
+    fun observePlanDays(recipeId: String): Flow<List<Int>>
+
+    @Query(
+        """
+        SELECT MIN(p.day) AS day, r.id AS recipe_id, r.nama AS recipe_name,
+               i.nama AS ingredient_name, ri.measure AS measure
+        FROM plan_entries p
+        JOIN recipes r ON r.id = p.recipeId
+        JOIN recipe_ingredients ri ON ri.recipe_id = r.id
+        JOIN ingredients i ON i.id = ri.ingredient_id
+        GROUP BY r.id, i.id, ri.measure
+        ORDER BY MIN(p.day), r.nama, i.nama
+        """
+    )
+    fun observeShoppingList(): Flow<List<ShoppingItem>>
+
     @Query("SELECT * FROM recipes WHERE id = :id")
     suspend fun getRecipe(id: String): RecipeEntity?
 
@@ -79,6 +109,9 @@ interface RecipeDao {
         """
     )
     suspend fun getIngredientLines(recipeId: String): List<IngredientLine>
+
+    @Query("DELETE FROM recipes WHERE source = 'api' AND id NOT IN (:keepIds)")
+    suspend fun deleteApiRecipesExcept(keepIds: List<String>)
 
     @Upsert
     suspend fun upsertRecipe(recipe: RecipeEntity)
@@ -103,6 +136,12 @@ interface RecipeDao {
 
     @Query("SELECT EXISTS(SELECT 1 FROM favorites WHERE recipe_id = :recipeId)")
     suspend fun isFavorite(recipeId: String): Boolean
+
+    @Insert(onConflict = OnConflictStrategy.IGNORE)
+    suspend fun insertPlan(entry: PlanEntryEntity)
+
+    @Query("DELETE FROM plan_entries WHERE day = :day AND recipeId = :recipeId")
+    suspend fun deletePlan(day: Int, recipeId: String)
 
     @Query("SELECT COUNT(*) FROM recipes")
     suspend fun countRecipes(): Int

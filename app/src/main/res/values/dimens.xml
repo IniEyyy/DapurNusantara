@@ -1,4 +1,4 @@
 <resources>
-    <dimen name="screen_padding">16dp</dimen>
     <dimen name="card_radius">16dp</dimen>
+    <dimen name="stroke">1.5dp</dimen>
 </resources>

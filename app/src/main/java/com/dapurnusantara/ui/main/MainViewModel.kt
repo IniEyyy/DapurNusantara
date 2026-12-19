@@ -52,6 +52,27 @@ class MainViewModel(
         .catch { emit(UiState.Error("Gagal membaca data lokal")) }
         .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), UiState.Loading)
 
+    val allRecipes: StateFlow<UiState<List<RecipeCard>>> = repository.observeSearch("", "Semua")
+        .map<List<RecipeCard>, UiState<List<RecipeCard>>> {
+            if (it.isEmpty()) UiState.Empty else UiState.Success(it)
+        }
+        .catch { emit(UiState.Error("Gagal membaca data lokal")) }
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), UiState.Loading)
+
+    init {
+        viewModelScope.launch {
+            repository.refreshRecipes().onFailure {
+                _messages.emit(R.string.network_error)
+            }
+        }
+    }
+
+    fun toggleFavorite(card: RecipeCard) {
+        viewModelScope.launch {
+            repository.setFavorite(card.id, !card.isFavorite)
+        }
+    }
+
     fun onQueryChange(value: String) {
         savedStateHandle[KEY_QUERY] = value
     }
@@ -60,7 +81,7 @@ class MainViewModel(
         val current = query.value.trim()
         if (current.isBlank()) return
         viewModelScope.launch {
-            repository.refreshSearch(current).onFailure {
+            repository.refreshRecipes().onFailure {
                 _messages.emit(R.string.network_error)
             }
         }

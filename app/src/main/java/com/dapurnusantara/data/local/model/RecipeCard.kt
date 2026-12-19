@@ -8,5 +8,6 @@ data class RecipeCard(
     val kategori: String?,
     @ColumnInfo(name = "image_url") val imageUrl: String?,
     @ColumnInfo(name = "image_local") val imageLocal: String?,
-    @ColumnInfo(name = "is_favorite") val isFavorite: Boolean
+    @ColumnInfo(name = "is_favorite") val isFavorite: Boolean,
+    val source: String
 )

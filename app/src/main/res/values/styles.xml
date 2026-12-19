@@ -1,0 +1,102 @@
+<resources>
+    <style name="TextAppearance.Dapur.Display" parent="">
+        <item name="android:fontFamily">@font/archivo_black</item>
+        <item name="android:textSize">34sp</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:letterSpacing">-0.01</item>
+        <item name="android:lineSpacingMultiplier">0.95</item>
+    </style>
+    <style name="TextAppearance.Dapur.Headline" parent="">
+        <item name="android:fontFamily">@font/archivo_black</item>
+        <item name="android:textSize">26sp</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:letterSpacing">-0.01</item>
+        <item name="android:lineSpacingMultiplier">0.95</item>
+    </style>
+    <style name="TextAppearance.Dapur.Title" parent="">
+        <item name="android:fontFamily">@font/plus_jakarta_sans_bold</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:lineSpacingMultiplier">1.15</item>
+    </style>
+    <style name="TextAppearance.Dapur.CardTitle" parent="">
+        <item name="android:fontFamily">@font/plus_jakarta_sans_bold</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:lineSpacingMultiplier">1.1</item>
+    </style>
+    <style name="TextAppearance.Dapur.Body" parent="">
+        <item name="android:fontFamily">@font/plus_jakarta_sans_regular</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">@color/ink_soft</item>
+        <item name="android:lineSpacingMultiplier">1.35</item>
+    </style>
+    <style name="TextAppearance.Dapur.BodyMedium" parent="">
+        <item name="android:fontFamily">@font/plus_jakarta_sans_medium</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/ink_soft</item>
+        <item name="android:lineSpacingMultiplier">1.3</item>
+    </style>
+    <style name="TextAppearance.Dapur.Small" parent="">
+        <item name="android:fontFamily">@font/plus_jakarta_sans_medium</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/muted</item>
+    </style>
+    <style name="TextAppearance.Dapur.Label" parent="">
+        <item name="android:fontFamily">@font/plus_jakarta_sans_bold</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:textColor">@color/pandan</item>
+        <item name="android:letterSpacing">0.12</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+    <style name="TextAppearance.Dapur.Label.Light" parent="TextAppearance.Dapur.Label">
+        <item name="android:textColor">@color/kunyit</item>
+    </style>
+
+    <style name="Widget.Dapur.Button" parent="Widget.Material3.Button">
+        <item name="android:fontFamily">@font/plus_jakarta_sans_bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:letterSpacing">0.01</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:paddingLeft">18dp</item>
+        <item name="android:paddingRight">18dp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="backgroundTint">@color/pandan</item>
+        <item name="android:textColor">@color/surface</item>
+        <item name="iconTint">@color/kunyit</item>
+        <item name="iconPadding">8dp</item>
+    </style>
+    <style name="Widget.Dapur.Button.Kunyit" parent="Widget.Dapur.Button">
+        <item name="backgroundTint">@color/kunyit</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="iconTint">@color/ink</item>
+    </style>
+    <style name="Widget.Dapur.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:fontFamily">@font/plus_jakarta_sans_bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:letterSpacing">0.01</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="strokeColor">@color/ink</item>
+        <item name="strokeWidth">1.5dp</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="iconTint">@color/ink</item>
+        <item name="iconPadding">8dp</item>
+        <item name="android:paddingLeft">16dp</item>
+        <item name="android:paddingRight">16dp</item>
+        <item name="android:minHeight">48dp</item>
+    </style>
+    <style name="Widget.Dapur.Chip" parent="Widget.Material3.Chip.Filter">
+        <item name="chipCornerRadius">10dp</item>
+        <item name="chipStrokeWidth">1.5dp</item>
+        <item name="chipStrokeColor">@color/ink</item>
+        <item name="chipBackgroundColor">@color/chip_bg</item>
+        <item name="checkedIconVisible">false</item>
+        <item name="chipIconVisible">false</item>
+        <item name="android:textColor">@color/chip_text</item>
+        <item name="android:fontFamily">@font/plus_jakarta_sans_bold</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:checkable">true</item>
+    </style>
+</resources>

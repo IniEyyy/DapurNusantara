@@ -28,6 +28,22 @@ object IngredientTranslations {
         "lemon" to "lemon",
         "salt" to "garam",
         "sugar" to "gula",
-        "soy sauce" to "kecap"
+        "soy sauce" to "kecap",
+        "cheese" to "keju",
+        "butter" to "mentega",
+        "flour" to "tepung",
+        "milk" to "susu",
+        "yogurt" to "yogurt",
+        "mango" to "mangga",
+        "banana" to "pisang",
+        "avocado" to "alpukat",
+        "cucumber" to "timun",
+        "spinach" to "bayam",
+        "cabbage" to "kubis",
+        "corn" to "jagung",
+        "mushroom" to "jamur",
+        "bread" to "roti",
+        "honey" to "madu",
+        "pepper" to "merica"
     )
 }

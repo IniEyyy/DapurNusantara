@@ -27,10 +27,20 @@ class DetailViewModel(
         .catch { emit(UiState.Error("Gagal memuat resep")) }
         .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), UiState.Loading)
 
+    val planDays: StateFlow<List<Int>> = repository.observePlanDays(recipeId)
+        .catch { emit(emptyList()) }
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), emptyList())
+
     fun toggleFavorite() {
         val current = (state.value as? UiState.Success)?.data ?: return
         viewModelScope.launch {
             repository.setFavorite(recipeId, !current.isFavorite)
+        }
+    }
+
+    fun addToPlan(day: Int) {
+        viewModelScope.launch {
+            repository.addToPlan(recipeId, day)
         }
     }
 

@@ -3,5 +3,6 @@ local.properties
 build
 .idea
 .superpowers
+.smoke
 *.iml
 .DS_Store
