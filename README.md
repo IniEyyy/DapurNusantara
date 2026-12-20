@@ -2,6 +2,12 @@
 
 Aplikasi katalog resep Android. Data utama disimpan di SQLite lokal dengan Room. Katalog dunia diambil dari DummyJSON.
 
+## Demo
+
+[![Pratinjau demo DapurNusantara](docs/demo/demo-preview.gif)](docs/demo/DapurNusantara-demo.mp4)
+
+[Putar video demo lengkap (34 detik, MP4)](docs/demo/DapurNusantara-demo.mp4). Alur: beranda, filter Sapi, cari `ayam`, detail dan favorit, rencana Senin, daftar belanja, lalu tab Favorit.
+
 ## Fitur
 
 - 30 resep Nusantara dengan foto asli dari Wikimedia Commons.
